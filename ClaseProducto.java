@@ -15,8 +15,7 @@ public class ClaseProducto {
 
         p1.mostrarInformacion();
         p2.mostrarInformacion();
-
-        // Intento de guardar un dato invalido
+        
         try {
             p1.setPrecio(-5);
         } catch (IllegalArgumentException e) {
