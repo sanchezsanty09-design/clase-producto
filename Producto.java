@@ -9,7 +9,7 @@ package claseproducto;
  * @author LENOVO 2026
  */
 public class Producto {
-    private final String codigo;   // no cambia: solo tiene getter
+    private final String codigo;  
     private String nombre;
     private double precio;
     private int stock;
@@ -19,7 +19,7 @@ public class Producto {
             throw new IllegalArgumentException("El codigo es obligatorio");
         }
         this.codigo = codigo;
-        // Se usan los setters para aplicar las mismas validaciones
+        
         setNombre(nombre);
         setPrecio(precio);
         setStock(stock);
